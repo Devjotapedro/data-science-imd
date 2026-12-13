@@ -1,0 +1,11 @@
+# Uso:
+#   docker compose up            -> abre o Jupyter em http://localhost:8888
+#   docker compose run --rm jupyter jupyter nbconvert --to notebook --execute --inplace aula_06/aula06.ipynb
+services:
+  jupyter:
+    build: ./docker
+    image: ds-imd:latest
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./:/work
