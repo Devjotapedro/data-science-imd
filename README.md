@@ -2,6 +2,9 @@
 
 Notebooks de estudo da disciplina de Ciência de Dados.
 
+- Aluno: João Pedro de Souza Coringa
+- Matrícula: 20260072457
+
 - `aula_2/`: roteiros das aulas 1 e 2
 - `aula_06/`: Imputação e Normalização de Dados
 - `aula_07/`: Estatística Inferencial
